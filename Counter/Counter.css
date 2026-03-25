@@ -1,0 +1,21 @@
+#MYcounter{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: Verdana;
+}
+#MYdiv{
+    text-align: center;
+}
+.buttons{
+    padding: 10px 20px;
+    font-size: 2em;
+    color: blanchedalmond;
+    background-color: red;
+    border-radius: 5px;
+    cursor:pointer;
+    transition: background-color 0.35s;
+}
+.buttons:hover{
+    background-color: hsl(214, 100%, 56%);
+}

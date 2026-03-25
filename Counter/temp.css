@@ -1,0 +1,17 @@
+
+#MYinput{
+    padding: 20px 5px;
+    text-align: center;
+}
+#MYsubmit{
+    background-color: blue;
+}
+h1{
+    color:blueviolet
+}
+form{
+    text-align: center;
+    max-width: 350px;
+    background-color: aqua;
+    margin: auto;
+}

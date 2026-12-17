@@ -317,21 +317,6 @@ For example:
 
 These details reflect the current code and can serve as opportunities for further practice.
 
-## Possible Improvements
-
-The projects can be extended as learning progresses:
-
-- Add keyboard input support to the Counter.
-- Add start, stop, and reset functionality to the Digital Clock.
-- Display guessing hints directly in the Number Guessing Game.
-- Track the number of attempts in the guessing game.
-- Add input constraints and improved validation to the Temperature Converter.
-- Improve responsive layouts and accessibility.
-- Refactor repeated logic into reusable functions.
-- Add additional exercises covering arrays, objects, loops, array methods, callbacks, and asynchronous JavaScript.
-
-These are potential learning extensions, not features currently implemented in the repository.
-
 ## Purpose
 
 The main purpose of this repository is to strengthen the understanding of JavaScript by writing and experimenting with code.
